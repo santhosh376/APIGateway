@@ -53,8 +53,8 @@ GET http://localhost:8080/products/...
 Replace the path suffix with whatever your Product Service exposes.
 
 **User Service**
-userService microservice repo link: 
-[User Service Authorization](https://github.com/santhosh376/userServiceAuthorization)
+userService microservice repo link:
+[User Service](https://github.com/santhosh376/userService)
 
 There is a commented example route mapping `/users/*` to a backend. To test the User Service through the gateway the same way as Product Service, enable a route whose **`uri`** is the Eureka service ID of your User Service (for example `lb://userservice`), matching how that app registers with Eureka. Until that route is enabled and aligned with your User Service’s Eureka name, only the Product Service path above is active in the current configuration.
 
